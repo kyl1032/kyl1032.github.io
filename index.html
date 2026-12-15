@@ -469,6 +469,68 @@
     display:block;margin-top:3px;font-size:12px;color:var(--ink-3);
   }
 
+  /* official partner chain · JCLU */
+  .chain{
+    margin-top:clamp(38px,6vw,66px);
+    padding:clamp(22px,4.4vw,38px) clamp(20px,4vw,36px) clamp(6px,1.4vw,14px);
+    border:1px solid var(--line);
+    border-radius:3px;
+    background:var(--bg-soft);
+    min-width:0;
+  }
+  @media (prefers-color-scheme:dark){
+    .chain{background:rgba(255,255,255,.028)}
+  }
+  .chain-head{
+    display:flex;flex-wrap:wrap;align-items:center;
+    gap:clamp(16px,3.4vw,32px);
+    padding-bottom:clamp(18px,3vw,26px);
+    border-bottom:1px solid var(--line);
+  }
+  .chain-logo{
+    display:block;flex:none;
+    width:clamp(170px,48vw,236px);height:auto;
+  }
+  @media (min-width:620px){ .chain-logo{width:clamp(196px,23vw,248px)} }
+  .chain-logo--dark{display:none}
+  @media (prefers-color-scheme:dark){
+    .chain-logo{display:none}
+    .chain-logo--dark{display:block}
+  }
+  .chain-copy{flex:1 1 200px;min-width:0}
+  .chain-copy .eyebrow{font-size:9.5px}
+  .chain-copy h3{
+    margin:13px 0 0;font-family:"Hahmlet",serif;font-weight:600;
+    font-size:clamp(18px,3.7vw,23px);line-height:1.42;letter-spacing:-0.02em;
+  }
+  .chain-copy p{
+    margin:9px 0 0;max-width:42ch;
+    font-size:12.8px;line-height:1.8;color:var(--ink-2);
+  }
+  .chain-grid{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:0 clamp(14px,3vw,26px);
+  }
+  @media (min-width:620px){ .chain-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  @media (min-width:980px){ .chain-grid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+  .chain-item{
+    padding:13px 2px 14px;
+    border-bottom:1px solid var(--line-2);
+    min-width:0;
+  }
+  .chain-branch{
+    display:block;
+    font-family:"Hahmlet",serif;font-weight:600;font-size:14.5px;letter-spacing:-0.015em;
+    color:var(--ink);line-height:1.4;word-break:keep-all;
+  }
+  .chain-owner{
+    display:block;margin-top:3px;font-size:12px;color:var(--ink-3);
+  }
+  .chain-note{
+    margin:0;padding:14px 2px 8px;
+    font-size:10.5px;letter-spacing:.08em;color:var(--ink-3);
+  }
+
   /* instagram strip */
   .insta{
     display:flex;align-items:center;gap:16px;
@@ -964,6 +1026,32 @@
         <div class="salon-item" data-region="other"><span class="salon-loc">제주</span><span class="salon-name">유아이래쉬</span><span class="salon-owner">유승희</span></div>
         <div class="salon-item" data-region="other"><span class="salon-loc">제주</span><span class="salon-name">아르떼뷰티네일</span><span class="salon-owner">맹태순</span></div>
         <div class="salon-item" data-region="other"><span class="salon-loc">일본</span><span class="salon-name">살롱드다한</span><span class="salon-owner">이하니</span></div>
+      </div>
+
+      <div class="chain reveal" id="jclu">
+        <div class="chain-head">
+          <img class="chain-logo" src="images/jclu-logo.png" alt="제이끌루 JCLU BY EYE BROW 로고" width="620" height="204">
+          <img class="chain-logo chain-logo--dark" src="images/jclu-logo-dark.png" alt="" aria-hidden="true" width="620" height="204">
+          <div class="chain-copy">
+            <span class="eyebrow"><i>JCLU</i>공식 협력 체인 브랜드</span>
+            <h3>제이끌루 11개 지점</h3>
+            <p>제이끌루(JCLU BY EYE BROW)는 대한미용교육연합회의 공식 협력 체인 브랜드입니다. 화성점을 시작으로 1호점부터 10호점까지, 11개 지점이 함께하고 있습니다.</p>
+          </div>
+        </div>
+        <div class="chain-grid">
+          <div class="chain-item"><span class="chain-branch">화성점</span><span class="chain-owner">김미애 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">1호점</span><span class="chain-owner">윤유미 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">2호점</span><span class="chain-owner">이상영 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">3호점</span><span class="chain-owner">안영진 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">4호점</span><span class="chain-owner">엄윤경 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">5호점</span><span class="chain-owner">유승희 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">6호점</span><span class="chain-owner">정은진 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">7호점</span><span class="chain-owner">김찬주 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">8호점</span><span class="chain-owner">최두리 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">9호점</span><span class="chain-owner">박선주 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">10호점</span><span class="chain-owner">구본림 원장</span></div>
+        </div>
+        <p class="chain-note">JCLU BY EYE BROW · 공식 협력 체인 11개 지점</p>
       </div>
     </div>
   </section>
