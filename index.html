@@ -522,7 +522,15 @@
   .chain-branch{
     display:block;
     font-family:"Hahmlet",serif;font-weight:600;font-size:14.5px;letter-spacing:-0.015em;
-    color:var(--ink);line-height:1.4;word-break:keep-all;
+    color:var(--ink);line-height:1.4;word-break:keep-all;white-space:nowrap;
+  }
+  .chain-dot{
+    font-style:normal;font-weight:500;color:var(--gold);
+    margin:0 .3em;font-size:.92em;
+  }
+  @media (max-width:379px){
+    .chain-branch{font-size:13.5px;letter-spacing:-0.02em}
+    .chain-dot{margin:0 .22em}
   }
   .chain-owner{
     display:block;margin-top:3px;font-size:12px;color:var(--ink-3);
@@ -1037,16 +1045,16 @@
         </div>
         <div class="chain-grid">
           <div class="chain-item"><span class="chain-branch">화성점</span><span class="chain-owner">김미애 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">1호점</span><span class="chain-owner">윤유미 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">2호점</span><span class="chain-owner">이상영 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">3호점</span><span class="chain-owner">안영진 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">4호점</span><span class="chain-owner">엄윤경 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">5호점</span><span class="chain-owner">유승희 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">6호점</span><span class="chain-owner">정은진 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">7호점</span><span class="chain-owner">김찬주 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">8호점</span><span class="chain-owner">최두리 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">9호점</span><span class="chain-owner">박선주 원장</span></div>
-          <div class="chain-item"><span class="chain-branch">10호점</span><span class="chain-owner">구본림 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">1호점<i class="chain-dot">·</i>검단</span><span class="chain-owner">윤유미 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">2호점<i class="chain-dot">·</i>청주</span><span class="chain-owner">이상영 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">3호점<i class="chain-dot">·</i>안성</span><span class="chain-owner">안영진 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">4호점<i class="chain-dot">·</i>울산</span><span class="chain-owner">엄윤경 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">5호점<i class="chain-dot">·</i>제주</span><span class="chain-owner">유승희 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">6호점<i class="chain-dot">·</i>천안</span><span class="chain-owner">정은진 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">7호점<i class="chain-dot">·</i>일산</span><span class="chain-owner">김찬주 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">8호점<i class="chain-dot">·</i>부평</span><span class="chain-owner">최두리 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">9호점<i class="chain-dot">·</i>남양</span><span class="chain-owner">박선주 원장</span></div>
+          <div class="chain-item"><span class="chain-branch">10호점<i class="chain-dot">·</i>천안</span><span class="chain-owner">구본림 원장</span></div>
         </div>
       </div>
     </div>
