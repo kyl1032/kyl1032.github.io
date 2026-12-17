@@ -633,6 +633,114 @@
   }
   .footer-copy{margin:0;font-size:10.5px;letter-spacing:.06em;color:var(--ink-3)}
 
+  /* seminar banner · BEYOND BEAUTY 2027 */
+  .seminar{padding:clamp(8px,2vw,18px) 0 clamp(20px,4vw,44px)}
+  .seminar-panel{
+    position:relative;overflow:hidden;min-width:0;
+    display:grid;gap:clamp(22px,4vw,40px);
+    padding:clamp(28px,5vw,52px) clamp(22px,4.5vw,48px);
+    border-radius:3px;
+    background:
+      radial-gradient(70% 70% at 100% 0%, rgba(214,184,124,.20), transparent 60%),
+      linear-gradient(135deg,#0A1630 0%, #14284C 58%, #0B1834 100%);
+    color:#F3ECDD;
+    box-shadow:0 34px 70px -48px rgba(9,18,38,.85), inset 0 0 0 1px rgba(226,196,138,.24);
+  }
+  .seminar-panel::before{
+    content:"";position:absolute;inset:10px;pointer-events:none;
+    border:1px solid rgba(226,196,138,.16);border-radius:2px;
+  }
+  .seminar-panel > *{position:relative;z-index:1}
+  @media (min-width:900px){
+    .seminar-panel{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:center}
+  }
+  .seminar-copy{min-width:0}
+  .seminar-badge{
+    display:inline-block;
+    font-family:"Bodoni Moda",serif;font-size:10.5px;letter-spacing:.18em;
+    color:#E3C583;
+    border-bottom:1px solid rgba(227,197,131,.45);padding-bottom:7px;
+  }
+  .seminar-title{
+    margin:18px 0 0;
+    font-family:"Bodoni Moda",serif;font-weight:600;
+    font-size:clamp(34px,7.4vw,56px);line-height:1.04;letter-spacing:.005em;
+    color:#E7C98A;text-wrap:balance;
+  }
+  .seminar-title span{display:block}
+  .seminar-guest{
+    margin:20px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;
+    font-size:13.5px;line-height:1.6;color:#DCE3F0;
+  }
+  .seminar-guest .tag{
+    display:inline-block;padding:3px 10px;
+    font-size:10.5px;font-weight:600;letter-spacing:.12em;color:#14213D;
+    background:linear-gradient(180deg,#F0DBA9,#D9B870);border-radius:2px;
+    white-space:nowrap;
+  }
+  .seminar-guest strong{color:#FFF8EA;font-weight:600;font-size:15px;letter-spacing:-.01em}
+  .seminar-quote{
+    margin:12px 0 0;padding-left:14px;border-left:2px solid #D9B870;
+    font-family:"Hahmlet",serif;font-weight:500;
+    font-size:clamp(16px,2.6vw,20px);line-height:1.62;letter-spacing:-.02em;
+    color:#FFF8EA;word-break:keep-all;text-wrap:balance;
+  }
+  .seminar-facts{
+    margin:24px 0 0;padding:18px 0 0;border-top:1px solid rgba(227,197,131,.22);
+    display:grid;gap:9px;
+  }
+  .seminar-facts div{display:flex;gap:12px;align-items:baseline;min-width:0}
+  .seminar-facts dt{
+    flex:none;width:34px;font-size:10px;letter-spacing:.16em;color:#D9B870;text-transform:uppercase;
+  }
+  .seminar-facts dd{margin:0;font-size:13.8px;line-height:1.6;color:#EDE6D8;word-break:keep-all}
+  .seminar-facts dd strong{font-weight:600;color:#FFF8EA}
+  .seminar-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px}
+  .seminar-cta{
+    background:linear-gradient(180deg,#F0DBA9,#D6B36B);color:#14203A;font-weight:700;
+    letter-spacing:.02em;
+  }
+  .seminar-cta:hover{transform:translateY(-1px);background:linear-gradient(180deg,#F6E4B8,#DDBD79)}
+  .seminar-cta:hover .arrow{transform:translate(2px,-1px)}
+  .seminar-poster-btn{
+    appearance:none;cursor:pointer;font-family:inherit;
+    display:inline-flex;align-items:center;gap:7px;
+    padding:13px 18px;font-size:12.5px;letter-spacing:.02em;
+    color:#EDE6D8;background:transparent;border:1px solid rgba(227,197,131,.34);border-radius:2px;
+    transition:border-color .25s ease,color .25s ease;
+  }
+  .seminar-poster-btn:hover{border-color:#D9B870;color:#FFF8EA}
+  .seminar-poster{
+    appearance:none;cursor:zoom-in;display:block;margin:0 auto;padding:0;border:0;
+    width:min(100%,280px);min-width:0;background:transparent;
+    border-radius:2px;overflow:hidden;
+    box-shadow:0 22px 44px -22px rgba(0,0,0,.75), 0 0 0 1px rgba(227,197,131,.35);
+    transition:transform .3s ease;
+  }
+  .seminar-poster:hover{transform:translateY(-2px)}
+  .seminar-poster img{display:block;width:100%;height:auto}
+  @media (min-width:900px){ .seminar-poster{width:100%;max-width:300px} }
+
+  dialog.poster-dialog{
+    padding:0;border:0;background:transparent;max-width:min(92vw,560px);max-height:92vh;
+    overflow:visible;color:#F3ECDD;
+  }
+  dialog.poster-dialog::backdrop{background:rgba(5,10,22,.86);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+  .poster-dialog-img{
+    display:block;max-width:100%;max-height:88vh;width:auto;height:auto;margin:0 auto;
+    border-radius:3px;box-shadow:0 30px 70px -20px rgba(0,0,0,.85), 0 0 0 1px rgba(227,197,131,.35);
+  }
+  .poster-close{
+    position:absolute;top:-14px;right:-14px;appearance:none;cursor:pointer;
+    width:38px;height:38px;border-radius:50%;
+    background:#F3ECDD;color:#14203A;border:0;
+    font-size:20px;line-height:1;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 6px 18px rgba(0,0,0,.4);
+  }
+  @media (max-width:560px){
+    .poster-close{top:8px;right:8px;width:34px;height:34px}
+  }
+
   /* reveal */
   html.js .reveal{
     opacity:0;transform:translateY(14px);
@@ -726,6 +834,34 @@
       </div>
       <div class="hero-seal">
         <img class="seal" src="images/kbef-logo.jpg" alt="대한미용교육연합회 공식 엠블럼" width="512" height="512" style="border-radius:50%;object-fit:cover;border:1px solid var(--gold-2);box-shadow:0 24px 48px -28px rgba(0,0,0,.45)">
+      </div>
+    </div>
+  </section>
+
+  <section id="seminar" class="seminar" aria-labelledby="seminar-title">
+    <div class="wrap">
+      <div class="seminar-panel reveal">
+        <div class="seminar-copy">
+          <span class="seminar-badge">5th ANNIVERSARY · 창립 5주년 기념 세미나</span>
+          <h2 class="seminar-title" id="seminar-title"><span>BEYOND BEAUTY</span><span>2027</span></h2>
+          <p class="seminar-guest"><span class="tag">특별 초청 강연</span><span>〈어쩌다 어른〉 <strong>김경일 교수</strong></span></p>
+          <p class="seminar-quote">“잘하는 원장에서, 따라오고 싶은 리더로”</p>
+          <dl class="seminar-facts">
+            <div><dt>일시</dt><dd><strong>2027년 2월 1일(월) 13:00 ~ 17:00</strong></dd></div>
+            <div><dt>장소</dt><dd>영등포 본아카데미 세미나장</dd></div>
+            <div><dt>참가</dt><dd>참가비 10만 원 · 선착순 200명 마감</dd></div>
+          </dl>
+          <div class="seminar-actions">
+            <a class="btn seminar-cta" href="https://naver.me/G6RTJiwu" target="_blank" rel="noopener noreferrer">
+              <span>세미나 참가 신청하기</span>
+              <svg class="arrow" aria-hidden="true"><use href="#arrow-def"/></svg>
+            </a>
+            <button type="button" class="seminar-poster-btn" data-poster-open>포스터 크게 보기</button>
+          </div>
+        </div>
+        <button type="button" class="seminar-poster" data-poster-open aria-label="BEYOND BEAUTY 2027 세미나 홍보 포스터 크게 보기">
+          <img src="images/kbef-2027-seminar-poster.jpg" alt="BEYOND BEAUTY 2027 대한미용교육연합회 창립 5주년 기념 세미나 포스터. 2027년 2월 1일(월) 13:00~17:00 영등포 본아카데미 세미나장, 특별 초청 강연 김경일 교수." width="1080" height="1527" loading="lazy" decoding="async">
+        </button>
       </div>
     </div>
   </section>
@@ -1100,6 +1236,11 @@
   </div>
 </footer>
 
+<dialog class="poster-dialog" id="poster-dialog" aria-label="BEYOND BEAUTY 2027 세미나 홍보 포스터">
+  <button type="button" class="poster-close" data-poster-close aria-label="포스터 닫기">×</button>
+  <img class="poster-dialog-img" src="images/kbef-2027-seminar-poster.jpg" alt="BEYOND BEAUTY 2027 대한미용교육연합회 창립 5주년 기념 세미나 포스터" width="1080" height="1527">
+</dialog>
+
 <script>
   (function(){
     var tabs = document.querySelectorAll('.salon-tab');
@@ -1144,6 +1285,26 @@
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     for (var j = 0; j < items.length; j++) io.observe(items[j]);
+  })();
+
+  (function(){
+    var dlg = document.getElementById('poster-dialog');
+    if (!dlg) return;
+    var opens = document.querySelectorAll('[data-poster-open]');
+    for (var i = 0; i < opens.length; i++) {
+      opens[i].addEventListener('click', function(e){
+        e.preventDefault();
+        if (dlg.showModal) { try { dlg.showModal(); } catch (err) { dlg.setAttribute('open', ''); } }
+        else { dlg.setAttribute('open', ''); }
+      });
+    }
+    var closeBtn = dlg.querySelector('[data-poster-close]');
+    if (closeBtn) closeBtn.addEventListener('click', function(){
+      if (dlg.close) dlg.close(); else dlg.removeAttribute('open');
+    });
+    dlg.addEventListener('click', function(e){
+      if (e.target === dlg) { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); }
+    });
   })();
 </script>
 </body>
